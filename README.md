@@ -18,14 +18,13 @@ Aspiring Machine Learning Engineer with a passion for building intelligent syste
 - **Frameworks & Tools:** Flask, MongoDB, Git, GitHub
 
 ---
-
 ## Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **Project 1** | *Coming soon...* | Python |
-| **Project 2** | *Coming soon...* | TBD |
-| **Project 3** | *Coming soon...* | TBD |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| **📚 StudyFlow** | Full-stack study planning application featuring a Flask REST API, MongoDB database, dynamic scheduling, and Docker deployment. | Python, Flask, MongoDB, JavaScript, Docker |
+| **🚴 Brevet Time REST API** | RESTful API for brevet control times with JSON/CSV endpoints, MongoDB integration, and query-based filtering. | Python, Flask, MongoDB, REST API, Docker |
+| **🧩 Vocabulary Anagram Game** | Interactive educational web application using AJAX for real-time vocabulary validation and dynamic gameplay. | Python, Flask, JavaScript, AJAX, HTML/CSS |
 
 ---
 
